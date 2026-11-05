@@ -15,7 +15,7 @@ Currently pursuing CompTIA Security+ while continuing to build and document prac
 - Package management and desktop administration
 
 **Virtualization & Homelab**
-- VMware Workstation Pro on a Windows 11 Pro host
+- VMware Workstation Pro on a Windows 11 IOT LTSC Host
 - Windows Server 2022 and Windows 11 Pro
 - Kali Linux and Metasploitable 2
 
@@ -31,7 +31,7 @@ Currently pursuing CompTIA Security+ while continuing to build and document prac
 - Git and GitHub
 
 **Local AI**
-- LM Studio and local model hosting
+- Lemonade and local model testing
 
 ---
 
@@ -39,4 +39,4 @@ Currently pursuing CompTIA Security+ while continuing to build and document prac
 
 ### [Homelab](https://github.com/Scripted-G/homelab)
 
-An evolving virtualization and systems lab built on a Windows 11 Pro host using VMware Workstation Pro. Includes Windows and Linux virtual machines, security testing environments, network assessment writeups, and planned Active Directory and network-segmentation work. Earlier versions of the lab ran on Ubuntu with QEMU/KVM and libvirt.
+An evolving virtualization and systems lab built on a Windows 11 IOT LTSC host using VMware Workstation Pro. Includes Windows and Linux virtual machines, security testing environments, network assessment writeups, and planned Active Directory and network-segmentation work. Earlier versions of the lab ran on Ubuntu with QEMU/KVM and libvirt.
