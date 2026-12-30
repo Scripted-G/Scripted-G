@@ -3,8 +3,6 @@
 
 Building hands-on experience across Windows and Linux systems, virtualization, networking, scripting, and cybersecurity.
 
-Currently pursuing CompTIA Security+ while continuing to build and document practical IT and systems projects.
-
 ---
 
 ## 🔧 What I Work With
